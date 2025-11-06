@@ -1,0 +1,14 @@
+﻿version: "3.9"
+services:
+  postgres:
+    image: postgres:16
+    container_name: cronify-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: cronify
+    ports: ["5433:5432"]
+  redis:
+    image: redis:7
+    container_name: cronify-redis
+    ports: ["6379:6379"]
